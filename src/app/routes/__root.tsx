@@ -1,12 +1,11 @@
+import styles from './layout.module.css'
 import { createRootRoute, Link, Outlet } from "@tanstack/react-router";
 
 const RootLayout = () => {
   return (
-    <>
-      <Link to="/">Home</Link>
-      <Link to="/about">About</Link>
+    <div className={styles.root}>
 			<Outlet/>
-    </>
+    </div>
   );
 };
 
